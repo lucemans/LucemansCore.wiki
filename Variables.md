@@ -1,5 +1,5 @@
 ## Player
-| Tables        | Are                              |
+| Variable      | Result                           |
 | ------------- |:--------------------------------:|
 | %p-prefix%    | Users Personal Prefix            |
 | %f-prefix%    | Full Prefix                      |

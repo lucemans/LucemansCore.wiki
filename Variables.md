@@ -7,3 +7,5 @@
 | %v-prefix%    | Vault Personal Prefix            |
 | %c-clan%      | Primary Clan Prefix              |
 | %cr-prefix%   | Clan Role Prefix (Leader/Member) |
+| %race%        | Race of Player                   |
+| %name%        | Name of Player                   |

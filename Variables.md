@@ -1,5 +1,9 @@
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+## Player
+| Tables        | Are                              |
+| ------------- |:--------------------------------:|
+| %p-prefix%    | Users Personal Prefix            |
+| %f-prefix%    | Full Prefix                      |
+| %r-prefix%    | Primary Role Prefix              |
+| %v-prefix%    | Vault Personal Prefix            |
+| %c-clan%      | Primary Clan Prefix              |
+| %cr-prefix%   | Clan Role Prefix (Leader/Member) |

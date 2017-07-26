@@ -11,6 +11,7 @@ These variables pertain to the executor of commands or the sender of a chat mess
 | %cr-prefix%   | Clan Role Prefix (Leader/Member) |
 | %race%        | Race of Player                   |
 | %name%        | Name of Player                   |
+| %g-prefix%    | Primary Group Prefix             |
 
 ## Chat Variables
 These variables are used in the NovaChat plugin and have no effect on any other formatted text.
